@@ -1,0 +1,353 @@
+
+/* =========================================================
+   IPL ANALYTICS DASHBOARD
+   Main Stylesheet
+   ========================================================= */
+
+
+/* =========================================================
+   1. GLOBAL APPLICATION
+   Change: Main background, default text color and font
+   ========================================================= */
+
+.stApp {
+    background-color: #F5F7FB;
+    color: #334155;
+    font-family: Arial, sans-serif;
+}
+
+/* Main content width and spacing */
+
+.block-container {
+    max-width: 1450px;
+    padding-top: 4rem !important;
+    padding-bottom: 3rem;
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+}
+
+
+/* =========================================================
+   2. SIDEBAR
+   Hide Streamlit's default sidebar
+   ========================================================= */
+
+[data-testid="stSidebar"] {
+    display: none;
+}
+
+
+/* =========================================================
+   3. TOP NAVIGATION BAR
+   Change: Navbar background, position, height and shadow
+   ========================================================= */
+
+.st-key-top_nav {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    z-index: 999999 !important;
+
+    background-color: #FFFFFF !important;
+
+    border-bottom: 1px solid #E5EAF2;
+
+    padding: 12px 35px 18px 35px !important;
+
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.06);
+}
+
+
+/* =========================================================
+   4. NAVBAR BRAND
+   Change: Logo, brand name and subtitle appearance
+   ========================================================= */
+
+.brand-area {
+    padding-top: 3px;
+}
+
+/* Brand name */
+
+.brand-title {
+    color: #172554;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    line-height: 1.3;
+}
+
+/* Brand subtitle */
+
+.brand-subtitle {
+    color: #64748B;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    margin-top: 3px;
+}
+
+
+/* =========================================================
+  
+/* =========================================================
+   5. NORMAL NAVIGATION BUTTONS
+   ========================================================= */
+
+/* Common navigation button */
+
+.st-key-top_nav .stButton button,
+.st-key-top_nav .stButton button p {
+    font-size: 17px !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+}
+
+/* Button dimensions */
+
+.st-key-top_nav .stButton button {
+    min-height: 46px !important;
+    padding: 8px 16px !important;
+    border-radius: 8px !important;
+    transition: all 0.2s ease;
+}
+
+/* Active navigation button */
+
+.st-key-top_nav .stButton button[kind="primary"] {
+    background-color: #c6ebcc !important;
+    color: #FFFFFF !important;
+    border: 1px solid transparent!important;
+}
+
+/* Inactive navigation button */
+
+.st-key-top_nav .stButton button[kind="tertiary"] {
+    background-color: transparent !important;
+    color: #111316 !important;
+    border: 1px solid transparent !important;
+}
+
+/* Hover effect */
+
+.st-key-top_nav .stButton button[kind="tertiary"]:hover {
+    background-color: #EAF1FF !important;
+    color: #2457C5 !important;
+}
+
+
+
+/* =========================================================
+   6. PAGE HEADINGS
+   Change: Main page titles and section headings
+   ========================================================= */
+
+h1 {
+    color: #172554 !important;
+    font-size: 25px !important;
+    font-weight: 650 !important;
+    letter-spacing: -1px;
+    padding: 5px !important;
+}
+
+h2 {
+    color: #1E293B !important;
+    font-size: 23px !important;
+    font-weight: 650 !important;
+}
+
+h3 {
+    color: #334155 !important;
+    font-size: 18px !important;
+    font-weight: 650 !important;
+}
+
+
+/* =========================================================
+   7. GENERAL TEXT
+   Change: Paragraphs, captions and labels
+   ========================================================= */
+
+p,
+label,
+li {
+    color: #475569;
+}
+
+/* Streamlit captions */
+
+.stCaption,
+[data-testid="stCaptionContainer"] {
+    color: #64748B !important;
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   8. METRIC CARDS
+   Change: Dashboard statistics cards
+   ========================================================= */
+
+[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+
+    border: 1px solid #E7ECF3;
+    border-radius: 13px;
+
+    padding: 19px 20px;
+
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.03);
+}
+
+/* Metric label */
+
+[data-testid="stMetricLabel"] {
+    color: #64748B !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+}
+
+/* Metric value */
+
+[data-testid="stMetricValue"] {
+    color: #172554 !important;
+    font-size: 27px !important;
+    font-weight: 750 !important;
+}
+
+
+/* =========================================================
+   9. GENERAL BUTTONS
+   Buttons outside the navbar
+   ========================================================= */
+
+.stMain .stButton button {
+    border-radius: 9px;
+
+    border: 1px solid #DCE4F0;
+
+    background-color: #FFFFFF;
+    color: #334155;
+
+    font-weight: 600;
+
+    transition: all 0.2s ease;
+}
+
+.stMain .stButton button:hover {
+    border-color: #2457C5;
+    color: #2457C5;
+}
+
+
+/* =========================================================
+   10. INPUT FIELDS AND SELECT BOXES
+   Change: Search inputs, dropdowns and filters
+   ========================================================= */
+
+.stSelectbox > div > div,
+.stTextInput input,
+.stNumberInput input {
+    border-radius: 9px;
+}
+
+/* Input text */
+
+.stTextInput input {
+    color: #334155;
+}
+
+/* Input focus */
+
+.stTextInput input:focus {
+    border-color: #2457C5;
+}
+
+
+/* =========================================================
+   11. DATA TABLES
+   Change: Player tables, team tables and match tables
+   ========================================================= */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid #E5EAF2;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   12. CHART CONTAINERS
+   Change: Plotly chart background and spacing
+   ========================================================= */
+
+[data-testid="stPlotlyChart"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E7ECF3;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+
+/* =========================================================
+   13. DIVIDERS
+   Change: Horizontal separator color
+   ========================================================= */
+
+hr {
+    border-color: #E2E8F0;
+}
+
+
+/* =========================================================
+   14. RESPONSIVE DESIGN
+   Adjust navbar and content for smaller screens
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    /* Main content spacing */
+
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+        padding-top: 8rem !important;
+    }
+
+    /* Navbar spacing */
+
+    .st-key-top_nav {
+        padding: 10px 12px !important;
+    }
+
+    /* Brand name */
+
+    .brand-title {
+        font-size: 19px;
+    }
+
+    /* Brand subtitle */
+
+    .brand-subtitle {
+        font-size: 8px;
+        letter-spacing: 0.5px;
+    }
+
+    /* Navigation buttons */
+
+    .st-key-top_nav .stButton button {
+        font-size: 21px;
+        padding: 4px 2px;
+        min-height: 35px;
+    }
+}
+
+
+/* =========================================================
+   END OF STYLESHEET
+   ========================================================= */
